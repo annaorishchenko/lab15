@@ -1,0 +1,42 @@
+.main {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  gap: 0;
+  background-color: #f8f9fa;
+  position: relative;
+}
+
+.main > * {
+  position: relative;
+}
+
+.main > :nth-child(1)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 5%;
+  height: 90%;
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, #ddd, #999, #ddd, transparent);
+}
+
+.main > :nth-child(2)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 5%;
+  height: 90%;
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, #ddd, #999, #ddd, transparent);
+}
+
+@media (max-width: 768px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+  
+  .main > :nth-child(1)::after,
+  .main > :nth-child(2)::after {
+    display: none;
+  }
+}

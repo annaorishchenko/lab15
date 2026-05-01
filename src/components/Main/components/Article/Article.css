@@ -1,0 +1,102 @@
+.article {
+  padding: 2rem;
+  background: white;
+  min-height: calc(100vh - 140px);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+  overflow-y: auto;
+}
+
+.article-content {
+  max-width: 800px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.article-content h1 {
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 2.2rem;
+  border-bottom: 3px solid #667eea;
+  padding-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.article-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 1.5rem;
+  text-align: justify;
+}
+
+/* Стили для контактов */
+.contacts-info {
+  margin-top: 2rem;
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.contact-item {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.contact-label {
+  font-weight: bold;
+  color: #667eea;
+}
+
+.contact-value {
+  color: #333;
+}
+
+/* Стили для 404 страницы */
+.not-found {
+  text-align: center;
+}
+
+.error-emoji {
+  font-size: 4rem;
+  margin-top: 2rem;
+  animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  75% { transform: translateX(10px); }
+}
+
+@media (max-width: 768px) {
+  .article {
+    padding: 1rem;
+  }
+  
+  .article-content h1 {
+    font-size: 1.8rem;
+  }
+  
+  .article-text {
+    font-size: 1rem;
+  }
+  
+  .contact-item {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}
